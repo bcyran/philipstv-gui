@@ -850,14 +850,14 @@ wheels = [
 
 [[package]]
 name = "ttkbootstrap"
-version = "1.20.4"
+version = "2.2.12"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pillow" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c3/af/a4ee7b8b4e198a94f1e68c871c239e5300857f040918fb20be47e4b0c8c7/ttkbootstrap-1.20.4.tar.gz", hash = "sha256:9dbea392231f9b977e94d753fc1acf12f3cf2324fcb996b2b4e0d0801b637161", size = 176612, upload-time = "2026-06-25T00:58:44.019Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bc/9a/5d944478af183ccb0f5389076c064d1d1dddbe9dbbedab9d39f1fde06620/ttkbootstrap-2.2.12.tar.gz", hash = "sha256:97effa13dcaf16279876653d02d745e0b9c3e2ff1face456fd43d631cbc9abad", size = 610527, upload-time = "2026-12-26T15:31:20.608Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/21/37/b2c3c8729be2d46ab41fde2f821fbf8ea526d9d0eaacad1e9a04a33ae67a/ttkbootstrap-1.20.4-py3-none-any.whl", hash = "sha256:47629f1fcd498231f766516ba77f3e2b07ee2fbdedb3ccb6e5a79500ad573b97", size = 191716, upload-time = "2026-06-25T00:58:43.003Z" },
+    { url = "https://files.pythonhosted.org/packages/26/f4/95049f7f16b118bda90de096d7f6660f21b7bf14dc2211cdd98c2ce0a215/ttkbootstrap-2.2.12-py3-none-any.whl", hash = "sha256:b97e22b4d24c18f3c0a8d1fd85a56138ab30ab5288273b019a91cf286d5a1252", size = 555384, upload-time = "2026-12-26T15:31:18.84Z" },
 ]
 
 [[package]]
